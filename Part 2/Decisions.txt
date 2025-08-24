@@ -1,0 +1,7 @@
+1. Unique SKU for consistency.
+
+2. Inventory history keeps audit log.
+
+3. Bundle table handles product kits.
+
+4. Indexes/constraints ensure data integrity.

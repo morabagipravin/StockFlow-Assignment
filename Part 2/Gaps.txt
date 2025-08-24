@@ -1,0 +1,7 @@
+1. Should SKUs be unique per company or across platform?
+
+2. Do we track who changed inventory?
+
+3. Can bundles contain other bundles?
+
+4. Do suppliers supply to multiple companies?

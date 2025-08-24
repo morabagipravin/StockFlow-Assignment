@@ -1,0 +1,5 @@
+1. No recent sales → empty array.
+
+2. No supplier → supplier: null.
+
+3. Division by zero → handled with fallback.

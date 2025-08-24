@@ -1,0 +1,13 @@
+1. Indentation error -> won’t run at all.
+
+2. Duplicate SKUs -> inventory/product confusion across system.
+
+3. Wrong schema (warehouse_id in product) -> product duplicated for each warehouse. Business logic error.
+
+4. Price issue -> wrong type saved, possible crash if string given.
+
+5. Missing fields -> 500 Internal Server Error for incomplete payloads.
+
+6. Partial commits -> product saved but no inventory -> dangling data.
+
+7. No error handling -> production crashes, inconsistent state.

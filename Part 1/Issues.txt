@@ -1,0 +1,13 @@
+1. Indentation – code inside create_product() is not indented (will break).
+
+2. SKU uniqueness - no check -> duplicate SKUs possible.
+
+Multiple warehouses - current design ties product to one warehouse (warehouse_id in product table). Wrong - product should be global, inventory should link it to warehouses.
+
+Price type - stored as raw value -> may fail if not float/decimal.
+
+Optional fields - code assumes all fields are present -> KeyError if missing.
+
+Transaction safety - committing twice (once for product, then for inventory). If second fails -> inconsistent DB.
+
+Error handling - no validation/exception handling. Will crash API.

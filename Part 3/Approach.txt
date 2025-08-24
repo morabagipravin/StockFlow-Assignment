@@ -1,0 +1,7 @@
+1. Query products below threshold.
+
+2. Filter only products with recent sales.
+
+3. Join warehouses + suppliers.
+
+4. Return clean JSON with alerts + total_alerts.
